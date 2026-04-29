@@ -33,21 +33,13 @@ export default function LandingPage() {
       <NavbarStyleCentered
       navItems={[
         {
-          name: "Curriculum",
-          id: "features",
-        },
+          name: "Curriculum",          id: "features"},
         {
-          name: "Instructors",
-          id: "team",
-        },
+          name: "Instructors",          id: "team"},
         {
-          name: "Pricing",
-          id: "pricing",
-        },
+          name: "Pricing",          id: "pricing"},
         {
-          name: "FAQ",
-          id: "faq",
-        },
+          name: "FAQ",          id: "faq"},
       ]}
       brandName="ForexMastery"
     />
@@ -56,98 +48,55 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroSplitTestimonial
       background={{
-        variant: "gradient-bars",
-      }}
+        variant: "gradient-bars"}}
       title="Master the Forex Market in 30 Minutes"
       description="Unlock the secrets to professional currency trading. Join our accelerated boot camp and start your journey towards financial independence today."
       testimonials={[
         {
-          name: "Alex R.",
-          handle: "@alex_trader",
-          testimonial: "Changed my entire approach to trading in just one week.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-executives-showing-thumbs-up_1098-1828.jpg",
-        },
+          name: "Alex R.",          handle: "@alex_trader",          testimonial: "Changed my entire approach to trading in just one week.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-executives-showing-thumbs-up_1098-1828.jpg"},
         {
-          name: "Sarah K.",
-          handle: "@sarah_fx",
-          testimonial: "Clear, concise, and incredibly actionable strategies.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/graduation-concept-with-students-looking-smartphone_23-2148201852.jpg",
-        },
+          name: "Sarah K.",          handle: "@sarah_fx",          testimonial: "Clear, concise, and incredibly actionable strategies.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/graduation-concept-with-students-looking-smartphone_23-2148201852.jpg"},
         {
-          name: "John M.",
-          handle: "@john_trade",
-          testimonial: "Finally a course that cuts the fluff.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-student-attending-school_23-2150911559.jpg",
-        },
+          name: "John M.",          handle: "@john_trade",          testimonial: "Finally a course that cuts the fluff.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-young-student-attending-school_23-2150911559.jpg"},
         {
-          name: "Emily P.",
-          handle: "@emily_fx",
-          testimonial: "The best investment I've made for my career.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/certificate-with-ribbon-bow-laptop_23-2148769668.jpg",
-        },
+          name: "Emily P.",          handle: "@emily_fx",          testimonial: "The best investment I've made for my career.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/certificate-with-ribbon-bow-laptop_23-2148769668.jpg"},
         {
-          name: "Mark D.",
-          handle: "@mark_trades",
-          testimonial: "The practical guidance here is unmatched.",
-          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/older-woman-with-thumb-up_1149-1162.jpg",
-        },
+          name: "Mark D.",          handle: "@mark_trades",          testimonial: "The practical guidance here is unmatched.",          rating: 5,
+          imageSrc: "http://img.b2bpic.net/free-photo/older-woman-with-thumb-up_1149-1162.jpg"},
       ]}
       buttons={[
         {
-          text: "Start Learning",
-          href: "#pricing",
-        },
+          text: "Start Learning",          href: "#pricing"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg?_wi=1"
+      imageSrc="http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg"
       mediaAnimation="slide-up"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-fair-haired-beautiful-female-woman-with-broad-smile-thumbs-up_176420-14970.jpg",
-          alt: "student portrait",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-fair-haired-beautiful-female-woman-with-broad-smile-thumbs-up_176420-14970.jpg",          alt: "student portrait"},
         {
-          src: "http://img.b2bpic.net/free-photo/optimistic-confident-carefree-chill-african-american-female_176420-31297.jpg",
-          alt: "student portrait",
-        },
+          src: "http://img.b2bpic.net/free-photo/optimistic-confident-carefree-chill-african-american-female_176420-31297.jpg",          alt: "student portrait"},
         {
-          src: "http://img.b2bpic.net/free-photo/blur-portrait-african-smiling-guy-with-his-hand-focus-relaxed-black-man-elegant-suit-sitting-bench-showing-thumb-up_197531-21913.jpg",
-          alt: "student portrait",
-        },
+          src: "http://img.b2bpic.net/free-photo/blur-portrait-african-smiling-guy-with-his-hand-focus-relaxed-black-man-elegant-suit-sitting-bench-showing-thumb-up_197531-21913.jpg",          alt: "student portrait"},
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-young-woman-sitting-cafe-with-laptop-making-notes-smiling-camera-working-having_1258-189145.jpg",
-          alt: "student portrait",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-young-woman-sitting-cafe-with-laptop-making-notes-smiling-camera-working-having_1258-189145.jpg",          alt: "student portrait"},
         {
-          src: "http://img.b2bpic.net/free-photo/happy-hispanic-university-student-using-laptop-homework-school-library_662251-1192.jpg",
-          alt: "student portrait",
-        },
+          src: "http://img.b2bpic.net/free-photo/happy-hispanic-university-student-using-laptop-homework-school-library_662251-1192.jpg",          alt: "student portrait"},
       ]}
       marqueeItems={[
         {
-          type: "text",
-          text: "Risk Management",
-        },
+          type: "text",          text: "Risk Management"},
         {
-          type: "text",
-          text: "Technical Analysis",
-        },
+          type: "text",          text: "Technical Analysis"},
         {
-          type: "text",
-          text: "Live Trading",
-        },
+          type: "text",          text: "Live Trading"},
         {
-          type: "text",
-          text: "Currency Pairs",
-        },
+          type: "text",          text: "Currency Pairs"},
         {
-          type: "text",
-          text: "Portfolio Growth",
-        },
+          type: "text",          text: "Portfolio Growth"},
       ]}
     />
   </div>
@@ -160,20 +109,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "1",
-          value: "10k+",
-          description: "Successful Students",
-        },
+          id: "1",          value: "10k+",          description: "Successful Students"},
         {
-          id: "2",
-          value: "500+",
-          description: "Strategy Modules",
-        },
+          id: "2",          value: "500+",          description: "Strategy Modules"},
         {
-          id: "3",
-          value: "98%",
-          description: "Satisfaction Rate",
-        },
+          id: "3",          value: "98%",          description: "Satisfaction Rate"},
       ]}
       title="Proven Results"
       description="Our methodologies are backed by thousands of successful trades."
@@ -187,49 +127,31 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Advanced Charting",
-          description: "Master technical analysis with precision tools.",
-          icon: BarChart2,
+          title: "Advanced Charting",          description: "Master technical analysis with precision tools.",          icon: BarChart2,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/man-trading-browsing-online-stock-investments-night_169016-57990.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/man-trading-browsing-online-stock-investments-night_169016-57990.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/startup-team-review-financial-reports-performance-metrics-laptop_482257-90887.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg?_wi=2",
-          imageAlt: "forex chart analysis",
+              imageSrc: "http://img.b2bpic.net/free-photo/startup-team-review-financial-reports-performance-metrics-laptop_482257-90887.jpg"},
+          ]
         },
         {
-          title: "Risk Management",
-          description: "Protect your capital like the pros.",
-          icon: Shield,
+          title: "Risk Management",          description: "Protect your capital like the pros.",          icon: Shield,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/gold-bitcoin-padlock_93675-128376.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/gold-bitcoin-padlock_93675-128376.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/piggy-with-coin-money-savings-concept-pink-background-3d-rendering_56104-1444.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/mobile-app-analytics-dashboard_23-2151957122.jpg",
-          imageAlt: "forex chart analysis",
+              imageSrc: "http://img.b2bpic.net/free-photo/piggy-with-coin-money-savings-concept-pink-background-3d-rendering_56104-1444.jpg"},
+          ]
         },
         {
-          title: "Mobile Trading",
-          description: "Trade on the go with real-time alerts.",
-          icon: Smartphone,
+          title: "Mobile Trading",          description: "Trade on the go with real-time alerts.",          icon: Smartphone,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=1",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-financial-neon-bull_23-2151691910.jpg",
-            },
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg?_wi=1",
-          imageAlt: "forex chart analysis",
+              imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-financial-neon-bull_23-2151691910.jpg"},
+          ]
         },
       ]}
       title="Comprehensive Curriculum"
@@ -244,23 +166,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       team={[
         {
-          id: "1",
-          name: "David Wells",
-          role: "Head Mentor",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=2",
-        },
+          id: "1",          name: "David Wells",          role: "Head Mentor",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg"},
         {
-          id: "2",
-          name: "Anna Chen",
-          role: "Market Analyst",
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg?_wi=2",
-        },
+          id: "2",          name: "Anna Chen",          role: "Market Analyst",          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg"},
         {
-          id: "3",
-          name: "Robert Stone",
-          role: "Risk Specialist",
-          imageSrc: "http://img.b2bpic.net/free-photo/conceptual-image-showcasing-businessman-digital-environment_482257-127120.jpg",
-        },
+          id: "3",          name: "Robert Stone",          role: "Risk Specialist",          imageSrc: "http://img.b2bpic.net/free-photo/conceptual-image-showcasing-businessman-digital-environment_482257-127120.jpg"},
       ]}
       title="Learn from Experts"
       description="Our mentors have decades of combined trading experience."
@@ -274,40 +184,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          name: "Alex R.",
-          role: "Trader",
-          testimonial: "The best course available.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-nice-friendlylooking-hispanic-male-student-yellow-tshirt-grinning-delighted-l_1258-109369.jpg",
-        },
+          id: "1",          name: "Alex R.",          role: "Trader",          testimonial: "The best course available.",          imageSrc: "http://img.b2bpic.net/free-photo/closeup-portrait-nice-friendlylooking-hispanic-male-student-yellow-tshirt-grinning-delighted-l_1258-109369.jpg"},
         {
-          id: "2",
-          name: "Sarah K.",
-          role: "Investor",
-          testimonial: "Absolutely life-changing strategies.",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-satisfied-bearded-guy-white-shirt-showing-thumbs-up-approval-like-agree-positive-answer_1258-26715.jpg",
-        },
+          id: "2",          name: "Sarah K.",          role: "Investor",          testimonial: "Absolutely life-changing strategies.",          imageSrc: "http://img.b2bpic.net/free-photo/close-up-satisfied-bearded-guy-white-shirt-showing-thumbs-up-approval-like-agree-positive-answer_1258-26715.jpg"},
         {
-          id: "3",
-          name: "John M.",
-          role: "Day Trader",
-          testimonial: "Clear, concise, professional.",
-          imageSrc: "http://img.b2bpic.net/free-photo/very-good-smiling-satisfied-woman-showing-thumbs-up-near-white-teeth-smile-give-approval-recommend-smth-excellent-standing-white_176420-40928.jpg",
-        },
+          id: "3",          name: "John M.",          role: "Day Trader",          testimonial: "Clear, concise, professional.",          imageSrc: "http://img.b2bpic.net/free-photo/very-good-smiling-satisfied-woman-showing-thumbs-up-near-white-teeth-smile-give-approval-recommend-smth-excellent-standing-white_176420-40928.jpg"},
         {
-          id: "4",
-          name: "Emily P.",
-          role: "Financier",
-          testimonial: "I've doubled my profit ratio.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-overjoyed-woman-rejoicing-her-success_74855-3513.jpg",
-        },
+          id: "4",          name: "Emily P.",          role: "Financier",          testimonial: "I've doubled my profit ratio.",          imageSrc: "http://img.b2bpic.net/free-photo/happy-overjoyed-woman-rejoicing-her-success_74855-3513.jpg"},
         {
-          id: "5",
-          name: "Mark D.",
-          role: "Student",
-          testimonial: "Easy to follow and execute.",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-satisfied-bearded-guy-white-shirt-showing-thumbs-up-approval-like-agree-positiv_1258-113975.jpg",
-        },
+          id: "5",          name: "Mark D.",          role: "Student",          testimonial: "Easy to follow and execute.",          imageSrc: "http://img.b2bpic.net/free-photo/closeup-satisfied-bearded-guy-white-shirt-showing-thumbs-up-approval-like-agree-positiv_1258-113975.jpg"},
       ]}
       title="Student Success Stories"
       description="See why traders choose us for their professional development."
@@ -321,34 +206,19 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "basic",
-          badge: "Essential",
-          price: "$99",
-          subtitle: "Perfect for beginners",
-          features: [
-            "Access to modules",
-            "Weekly webinars",
-          ],
+          id: "basic",          badge: "Essential",          price: "$99",          subtitle: "Perfect for beginners",          features: [
+            "Access to modules",            "Weekly webinars"],
           buttons: [
             {
-              text: "Get Started",
-            },
+              text: "Get Started"},
           ],
         },
         {
-          id: "pro",
-          badge: "Best Value",
-          price: "$299",
-          subtitle: "For serious traders",
-          features: [
-            "All basic features",
-            "Mentorship sessions",
-            "Live support",
-          ],
+          id: "pro",          badge: "Best Value",          price: "$299",          subtitle: "For serious traders",          features: [
+            "All basic features",            "Mentorship sessions",            "Live support"],
           buttons: [
             {
-              text: "Get Started",
-            },
+              text: "Get Started"},
           ],
         },
       ]}
@@ -363,20 +233,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",
-          title: "Is this for beginners?",
-          content: "Yes, absolutely. We start from the basics.",
-        },
+          id: "1",          title: "Is this for beginners?",          content: "Yes, absolutely. We start from the basics."},
         {
-          id: "2",
-          title: "What tools do I need?",
-          content: "A stable internet connection and a laptop.",
-        },
+          id: "2",          title: "What tools do I need?",          content: "A stable internet connection and a laptop."},
         {
-          id: "3",
-          title: "Can I trade on weekends?",
-          content: "Forex markets are closed on weekends.",
-        },
+          id: "3",          title: "Can I trade on weekends?",          content: "Forex markets are closed on weekends."},
       ]}
       title="Common Questions"
       description="Need more information? We are here to help."
@@ -391,15 +252,9 @@ export default function LandingPage() {
       description="Leave your email to get immediate access to our introductory lesson."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-        },
+          name: "name",          type: "text",          placeholder: "Your Name"},
         {
-          name: "email",
-          type: "email",
-          placeholder: "Your Email",
-        },
+          name: "email",          type: "email",          placeholder: "Your Email"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/top-view-smartphone-notebook-with-pencil-glass-water-pots-with-flowers-workplace_613910-4447.jpg"
     />
@@ -410,29 +265,19 @@ export default function LandingPage() {
       logoText="ForexMastery"
       columns={[
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "#",
-            },
+              label: "About Us",              href: "#"},
             {
-              label: "Contact",
-              href: "#",
-            },
+              label: "Contact",              href: "#"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Terms",
-              href: "#",
-            },
+              label: "Terms",              href: "#"},
             {
-              label: "Privacy",
-              href: "#",
-            },
+              label: "Privacy",              href: "#"},
           ],
         },
       ]}
