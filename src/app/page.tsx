@@ -103,7 +103,7 @@ export default function LandingPage() {
           href: "#pricing",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg?_wi=1"
       mediaAnimation="slide-up"
       avatars={[
         {
@@ -198,7 +198,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/startup-team-review-financial-reports-performance-metrics-laptop_482257-90887.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-man-investment-trading-this-deal-stock-exchange-people-working-office_146671-15034.jpg?_wi=2",
           imageAlt: "forex chart analysis",
         },
         {
@@ -222,13 +222,13 @@ export default function LandingPage() {
           icon: Smartphone,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=1",
             },
             {
               imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-financial-neon-bull_23-2151691910.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg?_wi=1",
           imageAlt: "forex chart analysis",
         },
       ]}
@@ -247,13 +247,13 @@ export default function LandingPage() {
           id: "1",
           name: "David Wells",
           role: "Head Mentor",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=2",
         },
         {
           id: "2",
           name: "Anna Chen",
           role: "Market Analyst",
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg?_wi=2",
         },
         {
           id: "3",
