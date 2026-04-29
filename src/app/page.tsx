@@ -148,7 +148,7 @@ export default function LandingPage() {
           title: "Mobile Trading",          description: "Trade on the go with real-time alerts.",          icon: Smartphone,
           mediaItems: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg"},
+              imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=1"},
             {
               imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-financial-neon-bull_23-2151691910.jpg"},
           ]
@@ -166,7 +166,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       team={[
         {
-          id: "1",          name: "David Wells",          role: "Head Mentor",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg"},
+          id: "1",          name: "David Wells",          role: "Head Mentor",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-smiley-woman-cozy-office_23-2149739353.jpg?_wi=2"},
         {
           id: "2",          name: "Anna Chen",          role: "Market Analyst",          imageSrc: "http://img.b2bpic.net/free-photo/middle-eastern-businessman-does-daily-tasks-corporate-job_482257-116713.jpg"},
         {
