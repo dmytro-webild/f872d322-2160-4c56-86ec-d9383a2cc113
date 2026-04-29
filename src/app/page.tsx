@@ -249,7 +249,7 @@ export default function LandingPage() {
       <ContactSplitForm
       useInvertedBackground={false}
       title="Start Your 30-Minute Journey"
-      description="Enter your email for instant access to our first 30-minute masterclass lesson"
+      description="Leave your email to get immediate access to our introductory lesson."
       inputs={[
         {
           name: "name",          type: "text",          placeholder: "Your Name"},
